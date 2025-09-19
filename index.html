@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+        <meta charset="UTF-8">
+        <title>Bestiario</title>
+        <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+        <h1>Bestiario</h1>
+
+        <div id="buscador-container">
+                <select id="filtro">
+                        <option value="titulo" selected>Título</option>
+                        <option value="autor">Autor</option>
+                        <option value="momento">Momento</option>
+                        <option value="nold">Número antiguo</option>
+                        <option value="nnew">Número nuevo</option>
+                        <option value="todos">Todos</option>
+                </select>
+                <input type="text" id="buscador" placeholder="Buscar canción...">
+        </div>
+
+        <h2>Orcos</h2>
+        <h3>Familia 1</h3>
+        <ul class="lista">
+                <li data-author="Andrea Bouranis"><a href="canciones/andrea_bouranis/alles_beim_alten.html">Orco</a></li>
+        </ul>
+        <h3>Familia 2</h3>
+        <ul class="lista">
+                <li data-author="Andrea Bouranis"><a href="canciones/andrea_bouranis/alles_beim_alten.html">Orco negro</a></li>
+        </ul>
+
+        <h2>Elfos</h2>
+        <h3>Familia 1</h3>
+        <ul class="lista">
+                <li data-author="Andrea Bouranis"><a href="canciones/andrea_bouranis/alles_beim_alten.html">Elfo</a></li>
+        </ul>
+        <h3>Familia 2</h3>
+        <ul class="lista">
+                <li data-author="Andrea Bouranis"><a href="canciones/andrea_bouranis/alles_beim_alten.html">Elfo negro</a></li>
+        </ul>
+
+        <script src="js/buscador.js"></script>
+</body>
+
+</html>
